@@ -20,6 +20,13 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
 
+Windows (MinGW / Git Bash / MINGW64):
+
+```bash
+python -m venv .venv
+source .venv/Scripts/activate
+```
+
 ### 2. Install dependencies
 
 ```bash
@@ -30,6 +37,12 @@ pip install -r requirements.txt
 
 ```bash
 python PROJECT11.py
+```
+
+If `python` is not recognized in MinGW, use:
+
+```bash
+py PROJECT11.py
 ```
 
 ## Notes
