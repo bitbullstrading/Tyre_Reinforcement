@@ -67,7 +67,7 @@ def compute_force(voltage, Vcc=5.0, R0_kohm=10.0):
     if voltage <= 0.01 or voltage >= Vcc:
         return 0.0
 
-    Rs_kohm = R0_kohm * (Vcc - voltage) / voltage   # FSR resistance
+    Rs_kohm = R0_kohm *  voltage / (Vcc - voltage)  # FSR resistance
 
     # Invert R = 271 * F^(-0.69)  →  F = (271 / R)^(1/0.69)
     force_g = (271.0 / Rs_kohm) ** (1.0 / 0.69)

@@ -5,8 +5,8 @@ from datetime import datetime
 timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
 filename = rf"H:\ACADEMICS\RESEARCH\sensor\fsr_data_{timestamp}.csv"
 # ---- CONFIG ----
-#port = 'COM6'      # Windows example
-port = '/dev/cu.usbmodem11101'
+port = 'COM6'      # Windows example
+# port = '/dev/cu.usbmodem11101'
 
 # port = '/dev/ttyACM0'  # Linux example
 baud = 9600
